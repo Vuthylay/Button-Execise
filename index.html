@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExeciseButton</title>
+</head>
+<style>
+    .container {
+        margin-top: 50px;
+        margin-left: 40px;
+    }
+
+    h3 {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 32px;
+    }
+
+    button {
+        /* padding: (top-bottom)(left-right); */
+        padding: 12px 30px;
+        /* border: none; បំបាត់ border */
+        border: none;
+        color: white;
+        /* border-radius: កំណត់ border ឱ្យក្រមោល */
+        border-radius: 6px;
+        margin: left 20px;
+    }
+
+    .BTN1 {
+        background-color: blue;
+        cursor: pointer;
+        transform: all 0.4s;
+    }
+
+    .BTN1:hover {
+        background-color: red;
+        /* transform: rotate(120deg);  */
+        transform: scale(1.1);
+    }
+
+
+    .BTN2 {
+        background-color: black;
+        cursor: pointer;
+    }
+
+    .BTN3 {
+        /* background-color: transparent;បំបាត់ព៌ណ */
+        background-color: transparent;
+        color: black;
+        border: 1px solid black;
+        border-radius: 50px;
+    }
+
+    .BTN4 {
+        background-color: rgb(115, 33, 156);
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    /* : hover ==> កើតឡើងពេលយើង​យកម៉ៅដាក់ពីលើ */
+    .BTN4:hover {
+        background-color: rgb(120, 33, 199);
+    }
+
+    .BTN5 {
+        background-color: brown;
+        cursor: pointer;
+        transition: all 0.3s;
+
+    }
+
+    .BTN5:hover {
+        background-color: transparent;
+        color: red;
+        /* border:  1px solid blue; */
+        outline: 2px solid blue;
+    }
+
+    .BTN6 {
+
+        background-color: transparent;
+        color: blue;
+        outline: 1px solid blue;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: all 0.3s;
+        /* Outline: មិនគិតទំហំ (Space)។ Border: គិតទំហំ (Space)។ */
+    }
+
+    .BTN6:hover {
+        background-color: black;
+        color: white;
+        /* outline: none; បំបាត់ Outline */
+        outline: none;
+    }
+
+    .BTN7 {
+
+        background-color: black;
+        color: blue;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .BTN7:hover {
+        /* transform: scale(); ==> ពង្រីក ឬពង្រួម */
+        transform: scale(1.1);
+        background-color: rgb(49, 49, 49);
+    }
+
+    .BTN8 {
+
+        background-color: blue;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .BTN8:hover {
+        /* transform: rotate (deg); ==> បង្វិល */
+        transform: rotate(30deg);
+        background-color: rgb(1, 1, 150);
+    }
+
+    .BTN9 {
+
+        background-color: brown;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .BTN9:hover {
+        /* transform: rotate (deg); ==> បង្វិល */
+        transform: scale(0.9);
+        /* background-color: rgb(1, 1, 150); */
+        transform: rotate(360deg);
+    }
+</style>
+
+<body>
+    <!-- Group BTN1 -->
+    <div class="container">
+        <h3><b>Primary</b></h3>
+        <button class="BTN1">Primary-btn</button>
+        <button class="BTN2">Primary-btn</button>
+        <button class="BTN3">Primary-btn</button>
+    </div>
+    <!-- Group BTN2 -->
+    <div class="container">
+        <h3><b>Primary</b></h3>
+        <button class="BTN4">Primary-btn</button>
+        <button class="BTN5">Primary-btn</button>
+        <button class="BTN6">Primary-btn</button>
+    </div>
+    <!-- Group BTN3 -->
+    <div class="container">
+        <h3><b>Primary</b></h3>
+        <button class="BTN7">Primary-btn</button>
+        <button class="BTN8">Primary-btn</button>
+        <button class="BTN9">Primary-btn</button>
+    </div>
+
+</body>
+
+</html>
